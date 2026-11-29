@@ -13,6 +13,7 @@ Her projenin sayfasında ne işe yaradığı, nasıl kurulacağı ve indirme ba�
 <a href="https://github.com/avsessisozx/sayi-atolyesi"><picture><source media="(prefers-color-scheme: dark)" srcset="kartlar/sayi-atolyesi-koyu.svg"><img src="kartlar/sayi-atolyesi.svg" width="49%" alt="Sayı Atölyesi: Sayıları görerek ve duyarak öğreten, internetsiz çalışan uygulama"></picture></a>
 <a href="https://github.com/avsessisozx/xnagram"><picture><source media="(prefers-color-scheme: dark)" srcset="kartlar/xnagram-koyu.svg"><img src="kartlar/xnagram.svg" width="49%" alt="XNagram: Nagram X tabanlı Telegram istemcisi: sürekli görünen çeviri düğmesi"></picture></a>
 <a href="https://github.com/avsessisozx/Droid-WinOs"><picture><source media="(prefers-color-scheme: dark)" srcset="kartlar/Droid-WinOs-koyu.svg"><img src="kartlar/Droid-WinOs.svg" width="49%" alt="Droid-WinOs: Windows programlarını (oyun değil) telefonda çalıştırma denemesi"></picture></a>
+<a href="https://github.com/avsessisozx/redmi-sunucu"><picture><source media="(prefers-color-scheme: dark)" srcset="kartlar/redmi-sunucu-koyu.svg"><img src="kartlar/redmi-sunucu.svg" width="49%" alt="Redmi Sunucu: Ekranı kırık, root'lu telefonu 7/24 açık ev sunucusuna çevirir: web paneli, dosya sunucusu, pil koruması"></picture></a>
 </p>
 
 ### 💻 Windows
