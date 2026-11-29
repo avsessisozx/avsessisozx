@@ -51,6 +51,12 @@
           "repo": "Droid-WinOs",
           "ikon": "brand-windows",
           "aciklama": "Windows programlarını (oyun değil) telefonda çalıştırma denemesi"
+        },
+        {
+          "ad": "Redmi Sunucu",
+          "repo": "redmi-sunucu",
+          "ikon": "server",
+          "aciklama": "Ekranı kırık, root'lu telefonu 7/24 açık ev sunucusuna çevirir: web paneli, dosya sunucusu, pil koruması"
         }
       ]
     },
