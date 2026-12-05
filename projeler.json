@@ -1,4 +1,10 @@
 {
+  "giris": "I build Android and Windows apps for my own needs. All of them are free, without ads and open source.",
+  "one_cikanlar": [
+    "Openplayer",
+    "Telemet",
+    "motorota"
+  ],
   "bolumler": [
     {
       "baslik": "Android",
@@ -8,55 +14,55 @@
           "ad": "LanBeam",
           "repo": "lanbeam",
           "ikon": "arrows-exchange",
-          "aciklama": "Aynı ağdaki cihazlar arasında hızlı dosya aktarımı: PC ↔ Android, Android ↔ Android"
+          "aciklama": "Fast file transfer between devices on the same network: PC to Android and Android to Android."
         },
         {
           "ad": "OpenPlayer",
           "repo": "Openplayer",
           "ikon": "player-play",
-          "aciklama": "Reklamsız video ve müzik oynatıcı: mpv motoru, ASS altyazı, 360° video, ağdan oynatma"
+          "aciklama": "An ad-free video and music player with the mpv engine, ASS subtitles, 360° video and network playback."
         },
         {
           "ad": "Telemet",
           "repo": "Telemet",
           "ikon": "map-pin",
-          "aciklama": "Telefonu DJI Osmo Action için GPS kumandasına çevirir: hız, rota, yükseklik, yatış açısı"
+          "aciklama": "Turns your phone into a GPS remote for DJI Osmo Action cameras: speed, route, altitude and lean angle."
         },
         {
           "ad": "MotoRota",
           "repo": "motorota",
           "ikon": "motorbike",
-          "aciklama": "Motosiklet için internetsiz navigasyon: otoyoldan kaçınma, istenmeyen yolları silme"
+          "aciklama": "Offline navigation for motorcycles. It can avoid motorways and you can remove roads you do not want."
         },
         {
           "ad": "Eski Kamera",
           "repo": "eski-kamera",
           "ikon": "camera",
-          "aciklama": "Eski bir telefon ya da kamera seç; foto ve video o cihazla çekilmiş gibi kaydedilir"
+          "aciklama": "Pick an old phone or camera, and your photos and videos are saved as if that device took them."
         },
         {
           "ad": "Sayı Atölyesi",
           "repo": "sayi-atolyesi",
           "ikon": "abacus",
-          "aciklama": "Sayıları görerek ve duyarak öğreten, internetsiz çalışan uygulama"
+          "aciklama": "An offline app that teaches numbers with pictures and sound."
         },
         {
           "ad": "XNagram",
           "repo": "xnagram",
           "ikon": "brand-telegram",
-          "aciklama": "Nagram X tabanlı Telegram istemcisi: sürekli görünen çeviri düğmesi"
+          "aciklama": "A Telegram client based on Nagram X, with a translate button that is always visible."
         },
         {
           "ad": "Droid-WinOs",
           "repo": "Droid-WinOs",
           "ikon": "brand-windows",
-          "aciklama": "Windows programlarını (oyun değil) telefonda çalıştırma denemesi"
+          "aciklama": "An experiment to run Windows programs (not games) on a phone."
         },
         {
           "ad": "Redmi Sunucu",
           "repo": "redmi-sunucu",
           "ikon": "server",
-          "aciklama": "Ekranı kırık, root'lu telefonu 7/24 açık ev sunucusuna çevirir: web paneli, dosya sunucusu, pil koruması"
+          "aciklama": "Turns a rooted phone with a broken screen into a home server that runs all day: web panel, file server and battery protection."
         }
       ]
     },
@@ -68,55 +74,55 @@
           "ad": "Ekran Işık Kontrol",
           "repo": "EkranIsikKontrol",
           "ikon": "sun",
-          "aciklama": "Monitör parlaklığı telefondaki gibi kaydırıcıyla; çözünürlük/Hz, gece ışığı, fare ışığı"
+          "aciklama": "Change monitor brightness with a slider like on a phone. It also sets resolution, refresh rate, night light and mouse light."
         },
         {
           "ad": "Telefon Ekranı",
           "repo": "telefon-ekrani",
           "ikon": "device-mobile",
-          "aciklama": "Ekranı kırık Android telefonu bilgisayardan kullan: scrcpy ile görüntü, fare ve klavye"
+          "aciklama": "Use an Android phone with a broken screen from your computer: screen, mouse and keyboard through scrcpy."
         },
         {
           "ad": "K55 Kontrol",
           "repo": "K55Kontrol",
           "ikon": "keyboard",
-          "aciklama": "Corsair K55 RGB PRO için iCUE gerektirmeyen, hafif aydınlatma ve makro uygulaması"
+          "aciklama": "A light lighting and macro app for the Corsair K55 RGB PRO keyboard. It does not need iCUE."
         },
         {
           "ad": "Douyin İndirici",
           "repo": "douyin-indirici",
           "ikon": "download",
-          "aciklama": "Douyin video ve resimlerini tek tek ya da profil olarak toplu indirir (Android de var)"
+          "aciklama": "Downloads Douyin videos and pictures one by one or a whole profile at once. There is also an Android version."
         },
         {
           "ad": "Instagram İndirici",
           "repo": "instagram-indirici",
           "ikon": "brand-instagram",
-          "aciklama": "Herkese açık Instagram profillerini toplu indirir (Android ve Chrome eklentisi de var)"
+          "aciklama": "Downloads public Instagram profiles in bulk. There is also an Android version and a Chrome extension."
         },
         {
           "ad": "Reels Gözlemci",
           "repo": "Mark-Down-42",
           "ikon": "eye",
-          "aciklama": "Instagram Reels akışını izleyip veri setine yazar, akışın tepkilerini incelemek için"
+          "aciklama": "Watches the Instagram Reels feed and saves it to a dataset, so you can study how the feed reacts."
         },
         {
           "ad": "Kimlik Merkezi",
           "repo": "kimlik-merkezi",
           "ikon": "fingerprint",
-          "aciklama": "Dijital izlerini kendi bilgisayarında toplar; aramaya ve yapay zekâya salt okunur erişim"
+          "aciklama": "Collects your digital traces on your own computer and gives search and AI tools read-only access."
         }
       ]
     },
     {
-      "baslik": "Hem Android hem Windows",
+      "baslik": "Android and Windows",
       "platform": "ikisi",
       "projeler": [
         {
           "ad": "TabletEkran",
           "repo": "tablet-ekran",
           "ikon": "device-tablet",
-          "aciklama": "Eski Android tableti Windows için kablosuz ikinci ekrana çevirir"
+          "aciklama": "Turns an old Android tablet into a wireless second screen for Windows."
         }
       ]
     }

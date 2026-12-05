@@ -1,4 +1,4 @@
-﻿# Profil sayfasını üretir: projeler.json -> kartlar/*.svg + README.md
+﻿# Profil sayfasını üretir: projeler.json -> kartlar/simge/*.svg + README.md
 # Her projenin son sürümü GitHub'dan okunur. GitHub Actions her gün çalıştırır; elle de çalıştırılabilir:
 #   powershell -ExecutionPolicy Bypass -File araclar\kartlari-uret.ps1
 # Yeni proje eklemek için yalnızca projeler.json'a bir satır ekleyin.
@@ -67,113 +67,112 @@ function Surum-Oku([string]$repo) {
     if ($env:GITHUB_TOKEN) { $basliklar['Authorization'] = "Bearer $($env:GITHUB_TOKEN)" }
     try {
         $r = Invoke-RestMethod -Uri "https://api.github.com/repos/$kullanici/$repo/releases?per_page=1" -Headers $basliklar
-        if ($r -and $r.Count -gt 0) { return @{ etiket = $r[0].tag_name; on = [bool]$r[0].prerelease } }
-        return @{ etiket = $null; on = $false }
+        if ($r -and $r.Count -gt 0) { return @{ etiket = $r[0].tag_name; on = [bool]$r[0].prerelease; tarih = [datetime]$r[0].published_at } }
+        return @{ etiket = $null; on = $false; tarih = $null }
     }
     catch { Write-Warning "$repo sürümü okunamadı: $($_.Exception.Message)"; return $null }
 }
 
-function Kart([object]$p, [string]$platform, [hashtable]$surum, [string]$mod) {
-    $t = $tema[$mod]
-    $pr = $platformRenk[$platform]
-    $pc = $pr[$mod]
-    $satirlar = Satirlara-Bol $p.aciklama 50 2
-    $sb = New-Object System.Text.StringBuilder
-    [void]$sb.Append("<svg xmlns='http://www.w3.org/2000/svg' width='440' height='132' viewBox='0 0 440 132' font-family=`"$yazi`">")
-    [void]$sb.Append("<title>$(Kacir $p.ad)</title>")
-    [void]$sb.Append("<rect x='0.5' y='0.5' width='439' height='131' rx='12' fill='$($t.zemin)' stroke='$($t.cizgi)'/>")
-    [void]$sb.Append("<rect x='18' y='20' width='52' height='52' rx='12' fill='$($pc[0])'/>")
-    [void]$sb.Append("<g transform='translate(29 31) scale(1.25)' fill='none' stroke='$($pc[1])' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'>$(Ikon-Ic $p.ikon)</g>")
-    [void]$sb.Append("<text x='86' y='40' font-size='17' font-weight='600' fill='$($t.baslik)'>$(Kacir $p.ad)</text>")
-    $y = 61
-    foreach ($s in $satirlar) {
-        [void]$sb.Append("<text x='86' y='$y' font-size='12.5' fill='$($t.metin)'>$(Kacir $s)</text>")
-        $y += 17
-    }
-    $x = 86
-    $h = Hap $x 96 $pr.ad $pc[0] $pc[2]
-    if ($mod -eq 'koyu') { $h = Hap $x 96 $pr.ad $pc[0] $pc[1] }
-    [void]$sb.Append($h.svg); $x += $h.genislik + 6
-    if ($surum -and $surum.etiket) {
-        $h = Hap $x 96 $surum.etiket $t.surumZ $t.surumY
-        [void]$sb.Append($h.svg); $x += $h.genislik + 6
-        if ($surum.on) { $h = Hap $x 96 'ön sürüm' $t.onZ $t.onY; [void]$sb.Append($h.svg) }
-    }
-    elseif ($surum) {
-        $h = Hap $x 96 'geliştiriliyor' $t.onZ $t.onY; [void]$sb.Append($h.svg)
-    }
-    [void]$sb.Append('</svg>')
-    return $sb.ToString()
+function Simge([object]$p, [string]$platform) {
+    # Gerçek uygulama ikonu yoksa: platform renginde yuvarlak zemin üstünde beyaz çizgi ikon
+    $renk = $platformRenk[$platform].acik[1]
+    return "<svg xmlns='http://www.w3.org/2000/svg' width='96' height='96' viewBox='0 0 96 96'>" +
+           "<circle cx='48' cy='48' r='48' fill='$renk'/>" +
+           "<g transform='translate(24 24) scale(2)' fill='none' stroke='#ffffff' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'>$(Ikon-Ic $p.ikon)</g></svg>"
 }
 
-function Baslik([int]$toplam, [hashtable]$sayilar) {
-    $ik = Ikon-Ic 'sparkles'
-    $sb = New-Object System.Text.StringBuilder
-    [void]$sb.Append("<svg xmlns='http://www.w3.org/2000/svg' width='900' height='170' viewBox='0 0 900 170' font-family=`"$yazi`">")
-    [void]$sb.Append("<title>avsessisozx projeleri</title>")
-    [void]$sb.Append("<rect width='900' height='170' rx='16' fill='#3C3489'/>")
-    [void]$sb.Append("<circle cx='800' cy='20' r='110' fill='#534AB7' opacity='0.55'/><circle cx='870' cy='150' r='70' fill='#7F77DD' opacity='0.35'/><circle cx='690' cy='160' r='34' fill='#534AB7' opacity='0.6'/>")
-    [void]$sb.Append("<rect x='36' y='38' width='60' height='60' rx='14' fill='#534AB7'/>")
-    [void]$sb.Append("<g transform='translate(48 50) scale(1.5)' fill='none' stroke='#EEEDFE' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'>$ik</g>")
-    [void]$sb.Append("<text x='116' y='66' font-size='30' font-weight='700' fill='#ffffff'>Projelerim</text>")
-    [void]$sb.Append("<text x='116' y='92' font-size='15' fill='#CECBF6'>Kendi ihtiyacım için yaptığım küçük, açık kaynak uygulamalar</text>")
-    $x = 36
-    foreach ($m in @("$toplam proje", "$($sayilar.android) Android", "$($sayilar.windows) Windows", "$($sayilar.ikisi) ikisinde de")) {
-        $g = [math]::Round($m.Length * 7.4 + 24)
-        [void]$sb.Append("<rect x='$x' y='118' width='$g' height='28' rx='14' fill='#26215C'/>")
-        [void]$sb.Append("<text x='$($x + $g / 2)' y='137' text-anchor='middle' font-size='13' font-weight='600' fill='#EEEDFE'>$(Kacir $m)</text>")
-        $x += $g + 8
-    }
-    [void]$sb.Append('</svg>')
-    return $sb.ToString()
+function Simge-Yolu([object]$p) {
+    if (Test-Path (Join-Path $kok "kartlar/uygulama/$($p.repo).png")) { return "kartlar/uygulama/$($p.repo).png" }
+    return "kartlar/simge/$($p.repo).svg"
 }
 
 # ---------------- Üretim ----------------
-$kartKlasoru = Join-Path $kok 'kartlar'
-$sayilar = @{ android = 0; windows = 0; ikisi = 0 }
-$toplam = 0
-$md = New-Object System.Text.StringBuilder
+$simgeKlasoru = Join-Path $kok 'kartlar/simge'
+if (-not (Test-Path $simgeKlasoru)) { New-Item -ItemType Directory -Path $simgeKlasoru | Out-Null }
+$platformAdi = @{ android = '📱 Android'; windows = '💻 Windows'; ikisi = '📱 💻 Android and Windows' }
 
+$tumu = New-Object System.Collections.Generic.List[object]
 foreach ($b in $veri.bolumler) {
-    $simge = @{ android = '📱'; windows = '💻'; ikisi = '🔁' }[$b.platform]
-    [void]$md.AppendLine("### $simge $($b.baslik)")
-    [void]$md.AppendLine()
-    [void]$md.AppendLine('<p>')
     foreach ($p in $b.projeler) {
-        $sayilar[$b.platform]++; $toplam++
         $surum = Surum-Oku $p.repo
-        if ($null -eq $surum) {
-            # API okunamadıysa eski kartı koru (varsa).
-            if (Test-Path (Join-Path $kartKlasoru "$($p.repo).svg")) { Write-Host "  $($p.ad): eski kart korunuyor" }
-            else { $surum = @{ etiket = $null; on = $false } }
-        }
-        if ($null -ne $surum) {
-            Yaz-Dosya (Join-Path $kartKlasoru "$($p.repo).svg") (Kart $p $b.platform $surum 'acik')
-            Yaz-Dosya (Join-Path $kartKlasoru "$($p.repo)-koyu.svg") (Kart $p $b.platform $surum 'koyu')
-            Write-Host "  $($p.ad): $($surum.etiket)$(if ($surum.on) { ' (ön sürüm)' })"
-        }
-        $alt = Kacir "$($p.ad): $($p.aciklama)"
-        [void]$md.AppendLine("<a href=`"https://github.com/$kullanici/$($p.repo)`"><picture><source media=`"(prefers-color-scheme: dark)`" srcset=`"kartlar/$($p.repo)-koyu.svg`"><img src=`"kartlar/$($p.repo).svg`" width=`"49%`" alt=`"$alt`"></picture></a>")
+        if ($null -eq $surum) { $surum = @{ etiket = $null; on = $false; tarih = $null; hata = $true } }
+        Yaz-Dosya (Join-Path $simgeKlasoru "$($p.repo).svg") (Simge $p $b.platform)
+        $tumu.Add([pscustomobject]@{ p = $p; platform = $b.platform; bolum = $b.baslik; surum = $surum })
+        Write-Host "  $($p.ad): $($surum.etiket)$(if ($surum.on) { ' (ön sürüm)' })"
     }
-    [void]$md.AppendLine('</p>')
-    [void]$md.AppendLine()
 }
 
-Yaz-Dosya (Join-Path $kartKlasoru 'baslik.svg') (Baslik $toplam $sayilar)
+function Surum-Metni($s) {
+    if ($s.hata) { return '' }
+    if (-not $s.etiket) { return '<sub>in development</sub>' }
+    $m = "<code>$(Kacir $s.etiket)</code>"
+    if ($s.on) { $m += ' <sub>pre-release</sub>' }
+    return $m
+}
 
-$diger = [IO.File]::ReadAllText((Join-Path $PSScriptRoot 'diger.md'), $utf8).Trim()
+# Öne çıkanlar: ekran görüntüsü + ikon + açıklama
+$one = New-Object System.Text.StringBuilder
+[void]$one.AppendLine('<table><tr>')
+foreach ($repo in $veri.one_cikanlar) {
+    $x = $tumu | Where-Object { $_.p.repo -eq $repo } | Select-Object -First 1
+    if (-not $x) { continue }
+    $u = "https://github.com/$kullanici/$repo"
+    [void]$one.AppendLine("<td width=`"33%`" valign=`"top`" align=`"center`">")
+    [void]$one.AppendLine("<a href=`"$u`"><img src=`"kartlar/ekran/$repo.png`" width=`"200`" alt=`"Screenshot of $(Kacir $x.p.ad)`"></a><br><br>")
+    [void]$one.AppendLine("<a href=`"$u`"><img src=`"$(Simge-Yolu $x.p)`" width=`"28`" align=`"absmiddle`"> <b>$(Kacir $x.p.ad)</b></a><br>")
+    [void]$one.AppendLine("<sub>$(Kacir $x.p.aciklama)</sub><br><br>")
+    $indir = if ($x.surum.etiket) { "<a href=`"$u/releases/latest`">⬇️ Download</a> · $(Surum-Metni $x.surum)" } else { Surum-Metni $x.surum }
+    [void]$one.AppendLine("$indir")
+    [void]$one.AppendLine('</td>')
+}
+[void]$one.AppendLine('</tr></table>')
+
+# Tüm projeler: sıkı tablo, bölüm bölüm
+$liste = New-Object System.Text.StringBuilder
+[void]$liste.AppendLine('<table>')
+$sonBolum = ''
+foreach ($x in $tumu) {
+    if ($x.bolum -ne $sonBolum) {
+        [void]$liste.AppendLine("<tr><th colspan=`"3`" align=`"left`">$($platformAdi[$x.platform])</th></tr>")
+        $sonBolum = $x.bolum
+    }
+    $u = "https://github.com/$kullanici/$($x.p.repo)"
+    $surumHucre = if ($x.surum.etiket) { "<a href=`"$u/releases/latest`">$(Surum-Metni $x.surum)</a>" } else { Surum-Metni $x.surum }
+    [void]$liste.AppendLine("<tr><td width=`"44`"><a href=`"$u`"><img src=`"$(Simge-Yolu $x.p)`" width=`"36`"></a></td><td><a href=`"$u`"><b>$(Kacir $x.p.ad)</b></a><br><sub>$(Kacir $x.p.aciklama)</sub></td><td align=`"right`" nowrap>$surumHucre</td></tr>")
+}
+[void]$liste.AppendLine('</table>')
+
+# Son sürümler (en yeni 5)
+$aylar = @('', 'January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December')
+$son = New-Object System.Text.StringBuilder
+foreach ($x in ($tumu | Where-Object { $_.surum.tarih } | Sort-Object { $_.surum.tarih } -Descending | Select-Object -First 5)) {
+    $t = $x.surum.tarih.ToUniversalTime().AddHours(3)
+    [void]$son.AppendLine("- **[$($x.p.ad) $($x.surum.etiket)](https://github.com/$kullanici/$($x.p.repo)/releases/tag/$($x.surum.etiket))** · $($aylar[$t.Month]) $($t.Day), $($t.Year)")
+}
+
+$toplam = $tumu.Count
 $readme = @"
-<p align="center"><img src="kartlar/baslik.svg" width="100%" alt="Projelerim: kendi ihtiyacım için yaptığım küçük, açık kaynak uygulamalar"></p>
+<p align="center"><img src="kartlar/vitrin.png" width="100%" alt="Screenshots of OpenPlayer, Telemet, MotoRota, LanBeam, Eski Kamera, K55 Kontrol and Ekran Işık Kontrol"></p>
 
-Her projenin sayfasında ne işe yaradığı, nasıl kurulacağı ve indirme bağlantısı var. Bir karta tıklayınca o projenin sayfası açılır.
+<h1 align="center">Apps I build for my own needs</h1>
 
-$($md.ToString().Trim())
+<p align="center">$($veri.giris)</p>
 
-$diger
+## ⭐ Featured
+
+$($one.ToString().Trim())
+
+## 🆕 Latest releases
+
+$($son.ToString().Trim())
+
+## 🗂️ All projects ($toplam)
+
+$($liste.ToString().Trim())
 
 ---
 
-<sub>Kartlardaki sürüm numaraları her gün kendiliğinden güncellenir. Uygulamaları yalnızca bu hesabın sürüm sayfalarından indir.</sub>
+<sub>Version numbers update automatically every day. Download the apps only from the release pages of this account.</sub>
 "@
 Yaz-Dosya (Join-Path $kok 'README.md') ($readme.Replace("`r`n", "`n") + "`n")
 Write-Host "Tamam: $toplam proje, README.md yazıldı."

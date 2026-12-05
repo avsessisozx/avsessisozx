@@ -1,45 +1,65 @@
-<p align="center"><img src="kartlar/baslik.svg" width="100%" alt="Projelerim: kendi ihtiyacım için yaptığım küçük, açık kaynak uygulamalar"></p>
+<p align="center"><img src="kartlar/vitrin.png" width="100%" alt="Screenshots of OpenPlayer, Telemet, MotoRota, LanBeam, Eski Kamera, K55 Kontrol and Ekran Işık Kontrol"></p>
 
-Her projenin sayfasında ne işe yaradığı, nasıl kurulacağı ve indirme bağlantısı var. Bir karta tıklayınca o projenin sayfası açılır.
+<h1 align="center">Apps I build for my own needs</h1>
 
-### 📱 Android
+<p align="center">I build Android and Windows apps for my own needs. All of them are free, without ads and open source.</p>
 
-<p>
-<a href="https://github.com/avsessisozx/lanbeam"><picture><source media="(prefers-color-scheme: dark)" srcset="kartlar/lanbeam-koyu.svg"><img src="kartlar/lanbeam.svg" width="49%" alt="LanBeam: Aynı ağdaki cihazlar arasında hızlı dosya aktarımı: PC ↔ Android, Android ↔ Android"></picture></a>
-<a href="https://github.com/avsessisozx/Openplayer"><picture><source media="(prefers-color-scheme: dark)" srcset="kartlar/Openplayer-koyu.svg"><img src="kartlar/Openplayer.svg" width="49%" alt="OpenPlayer: Reklamsız video ve müzik oynatıcı: mpv motoru, ASS altyazı, 360° video, ağdan oynatma"></picture></a>
-<a href="https://github.com/avsessisozx/Telemet"><picture><source media="(prefers-color-scheme: dark)" srcset="kartlar/Telemet-koyu.svg"><img src="kartlar/Telemet.svg" width="49%" alt="Telemet: Telefonu DJI Osmo Action için GPS kumandasına çevirir: hız, rota, yükseklik, yatış açısı"></picture></a>
-<a href="https://github.com/avsessisozx/motorota"><picture><source media="(prefers-color-scheme: dark)" srcset="kartlar/motorota-koyu.svg"><img src="kartlar/motorota.svg" width="49%" alt="MotoRota: Motosiklet için internetsiz navigasyon: otoyoldan kaçınma, istenmeyen yolları silme"></picture></a>
-<a href="https://github.com/avsessisozx/eski-kamera"><picture><source media="(prefers-color-scheme: dark)" srcset="kartlar/eski-kamera-koyu.svg"><img src="kartlar/eski-kamera.svg" width="49%" alt="Eski Kamera: Eski bir telefon ya da kamera seç; foto ve video o cihazla çekilmiş gibi kaydedilir"></picture></a>
-<a href="https://github.com/avsessisozx/sayi-atolyesi"><picture><source media="(prefers-color-scheme: dark)" srcset="kartlar/sayi-atolyesi-koyu.svg"><img src="kartlar/sayi-atolyesi.svg" width="49%" alt="Sayı Atölyesi: Sayıları görerek ve duyarak öğreten, internetsiz çalışan uygulama"></picture></a>
-<a href="https://github.com/avsessisozx/xnagram"><picture><source media="(prefers-color-scheme: dark)" srcset="kartlar/xnagram-koyu.svg"><img src="kartlar/xnagram.svg" width="49%" alt="XNagram: Nagram X tabanlı Telegram istemcisi: sürekli görünen çeviri düğmesi"></picture></a>
-<a href="https://github.com/avsessisozx/Droid-WinOs"><picture><source media="(prefers-color-scheme: dark)" srcset="kartlar/Droid-WinOs-koyu.svg"><img src="kartlar/Droid-WinOs.svg" width="49%" alt="Droid-WinOs: Windows programlarını (oyun değil) telefonda çalıştırma denemesi"></picture></a>
-<a href="https://github.com/avsessisozx/redmi-sunucu"><picture><source media="(prefers-color-scheme: dark)" srcset="kartlar/redmi-sunucu-koyu.svg"><img src="kartlar/redmi-sunucu.svg" width="49%" alt="Redmi Sunucu: Ekranı kırık, root'lu telefonu 7/24 açık ev sunucusuna çevirir: web paneli, dosya sunucusu, pil koruması"></picture></a>
-</p>
+## ⭐ Featured
 
-### 💻 Windows
+<table><tr>
+<td width="33%" valign="top" align="center">
+<a href="https://github.com/avsessisozx/Openplayer"><img src="kartlar/ekran/Openplayer.png" width="200" alt="Screenshot of OpenPlayer"></a><br><br>
+<a href="https://github.com/avsessisozx/Openplayer"><img src="kartlar/uygulama/Openplayer.png" width="28" align="absmiddle"> <b>OpenPlayer</b></a><br>
+<sub>An ad-free video and music player with the mpv engine, ASS subtitles, 360° video and network playback.</sub><br><br>
+<a href="https://github.com/avsessisozx/Openplayer/releases/latest">⬇️ Download</a> · <code>v1.0.0-beta23</code> <sub>pre-release</sub>
+</td>
+<td width="33%" valign="top" align="center">
+<a href="https://github.com/avsessisozx/Telemet"><img src="kartlar/ekran/Telemet.png" width="200" alt="Screenshot of Telemet"></a><br><br>
+<a href="https://github.com/avsessisozx/Telemet"><img src="kartlar/uygulama/Telemet.png" width="28" align="absmiddle"> <b>Telemet</b></a><br>
+<sub>Turns your phone into a GPS remote for DJI Osmo Action cameras: speed, route, altitude and lean angle.</sub><br><br>
+<a href="https://github.com/avsessisozx/Telemet/releases/latest">⬇️ Download</a> · <code>v0.1.26</code>
+</td>
+<td width="33%" valign="top" align="center">
+<a href="https://github.com/avsessisozx/motorota"><img src="kartlar/ekran/motorota.png" width="200" alt="Screenshot of MotoRota"></a><br><br>
+<a href="https://github.com/avsessisozx/motorota"><img src="kartlar/uygulama/motorota.png" width="28" align="absmiddle"> <b>MotoRota</b></a><br>
+<sub>Offline navigation for motorcycles. It can avoid motorways and you can remove roads you do not want.</sub><br><br>
+<a href="https://github.com/avsessisozx/motorota/releases/latest">⬇️ Download</a> · <code>v0.3.0</code>
+</td>
+</tr></table>
 
-<p>
-<a href="https://github.com/avsessisozx/EkranIsikKontrol"><picture><source media="(prefers-color-scheme: dark)" srcset="kartlar/EkranIsikKontrol-koyu.svg"><img src="kartlar/EkranIsikKontrol.svg" width="49%" alt="Ekran Işık Kontrol: Monitör parlaklığı telefondaki gibi kaydırıcıyla; çözünürlük/Hz, gece ışığı, fare ışığı"></picture></a>
-<a href="https://github.com/avsessisozx/telefon-ekrani"><picture><source media="(prefers-color-scheme: dark)" srcset="kartlar/telefon-ekrani-koyu.svg"><img src="kartlar/telefon-ekrani.svg" width="49%" alt="Telefon Ekranı: Ekranı kırık Android telefonu bilgisayardan kullan: scrcpy ile görüntü, fare ve klavye"></picture></a>
-<a href="https://github.com/avsessisozx/K55Kontrol"><picture><source media="(prefers-color-scheme: dark)" srcset="kartlar/K55Kontrol-koyu.svg"><img src="kartlar/K55Kontrol.svg" width="49%" alt="K55 Kontrol: Corsair K55 RGB PRO için iCUE gerektirmeyen, hafif aydınlatma ve makro uygulaması"></picture></a>
-<a href="https://github.com/avsessisozx/douyin-indirici"><picture><source media="(prefers-color-scheme: dark)" srcset="kartlar/douyin-indirici-koyu.svg"><img src="kartlar/douyin-indirici.svg" width="49%" alt="Douyin İndirici: Douyin video ve resimlerini tek tek ya da profil olarak toplu indirir (Android de var)"></picture></a>
-<a href="https://github.com/avsessisozx/instagram-indirici"><picture><source media="(prefers-color-scheme: dark)" srcset="kartlar/instagram-indirici-koyu.svg"><img src="kartlar/instagram-indirici.svg" width="49%" alt="Instagram İndirici: Herkese açık Instagram profillerini toplu indirir (Android ve Chrome eklentisi de var)"></picture></a>
-<a href="https://github.com/avsessisozx/Mark-Down-42"><picture><source media="(prefers-color-scheme: dark)" srcset="kartlar/Mark-Down-42-koyu.svg"><img src="kartlar/Mark-Down-42.svg" width="49%" alt="Reels Gözlemci: Instagram Reels akışını izleyip veri setine yazar, akışın tepkilerini incelemek için"></picture></a>
-<a href="https://github.com/avsessisozx/kimlik-merkezi"><picture><source media="(prefers-color-scheme: dark)" srcset="kartlar/kimlik-merkezi-koyu.svg"><img src="kartlar/kimlik-merkezi.svg" width="49%" alt="Kimlik Merkezi: Dijital izlerini kendi bilgisayarında toplar; aramaya ve yapay zekâya salt okunur erişim"></picture></a>
-</p>
+## 🆕 Latest releases
 
-### 🔁 Hem Android hem Windows
+- **[Telemet v0.1.26](https://github.com/avsessisozx/Telemet/releases/tag/v0.1.26)** · December 6, 2026
+- **[Redmi Sunucu v0.9.15](https://github.com/avsessisozx/redmi-sunucu/releases/tag/v0.9.15)** · December 6, 2026
+- **[Telefon Ekranı v1.2.1](https://github.com/avsessisozx/telefon-ekrani/releases/tag/v1.2.1)** · December 3, 2026
+- **[MotoRota v0.3.0](https://github.com/avsessisozx/motorota/releases/tag/v0.3.0)** · November 29, 2026
+- **[Reels Gözlemci v0.6.0](https://github.com/avsessisozx/Mark-Down-42/releases/tag/v0.6.0)** · November 22, 2026
 
-<p>
-<a href="https://github.com/avsessisozx/tablet-ekran"><picture><source media="(prefers-color-scheme: dark)" srcset="kartlar/tablet-ekran-koyu.svg"><img src="kartlar/tablet-ekran.svg" width="49%" alt="TabletEkran: Eski Android tableti Windows için kablosuz ikinci ekrana çevirir"></picture></a>
-</p>
+## 🗂️ All projects (17)
 
-### 🧩 Diğer
-
-- [APK Çalıştırıcı](https://github.com/avsessisozx/apk-calistirici): APK'ya çift tıkla, Android uygulaması Windows'ta açılsın. Geliştirme aşamasında.
-- [Ekransız Android → PC](https://github.com/avsessisozx/ekransiz-android-scrcpy): Ekranı bozuk telefonu adb ve scrcpy ile bilgisayardan kontrol etme rehberi (İngilizce).
-- Başkalarının projelerinden fork'lar: [apk-reverse](https://github.com/avsessisozx/apk-reverse) (APK tersine mühendislik aracı), [sabantv](https://github.com/avsessisozx/sabantv) (Cloudstream eklenti şablonu).
+<table>
+<tr><th colspan="3" align="left">📱 Android</th></tr>
+<tr><td width="44"><a href="https://github.com/avsessisozx/lanbeam"><img src="kartlar/uygulama/lanbeam.png" width="36"></a></td><td><a href="https://github.com/avsessisozx/lanbeam"><b>LanBeam</b></a><br><sub>Fast file transfer between devices on the same network: PC to Android and Android to Android.</sub></td><td align="right" nowrap><a href="https://github.com/avsessisozx/lanbeam/releases/latest"><code>v0.5.0</code></a></td></tr>
+<tr><td width="44"><a href="https://github.com/avsessisozx/Openplayer"><img src="kartlar/uygulama/Openplayer.png" width="36"></a></td><td><a href="https://github.com/avsessisozx/Openplayer"><b>OpenPlayer</b></a><br><sub>An ad-free video and music player with the mpv engine, ASS subtitles, 360° video and network playback.</sub></td><td align="right" nowrap><a href="https://github.com/avsessisozx/Openplayer/releases/latest"><code>v1.0.0-beta23</code> <sub>pre-release</sub></a></td></tr>
+<tr><td width="44"><a href="https://github.com/avsessisozx/Telemet"><img src="kartlar/uygulama/Telemet.png" width="36"></a></td><td><a href="https://github.com/avsessisozx/Telemet"><b>Telemet</b></a><br><sub>Turns your phone into a GPS remote for DJI Osmo Action cameras: speed, route, altitude and lean angle.</sub></td><td align="right" nowrap><a href="https://github.com/avsessisozx/Telemet/releases/latest"><code>v0.1.26</code></a></td></tr>
+<tr><td width="44"><a href="https://github.com/avsessisozx/motorota"><img src="kartlar/uygulama/motorota.png" width="36"></a></td><td><a href="https://github.com/avsessisozx/motorota"><b>MotoRota</b></a><br><sub>Offline navigation for motorcycles. It can avoid motorways and you can remove roads you do not want.</sub></td><td align="right" nowrap><a href="https://github.com/avsessisozx/motorota/releases/latest"><code>v0.3.0</code></a></td></tr>
+<tr><td width="44"><a href="https://github.com/avsessisozx/eski-kamera"><img src="kartlar/uygulama/eski-kamera.png" width="36"></a></td><td><a href="https://github.com/avsessisozx/eski-kamera"><b>Eski Kamera</b></a><br><sub>Pick an old phone or camera, and your photos and videos are saved as if that device took them.</sub></td><td align="right" nowrap><a href="https://github.com/avsessisozx/eski-kamera/releases/latest"><code>v0.4.0</code></a></td></tr>
+<tr><td width="44"><a href="https://github.com/avsessisozx/sayi-atolyesi"><img src="kartlar/uygulama/sayi-atolyesi.png" width="36"></a></td><td><a href="https://github.com/avsessisozx/sayi-atolyesi"><b>Sayı Atölyesi</b></a><br><sub>An offline app that teaches numbers with pictures and sound.</sub></td><td align="right" nowrap><a href="https://github.com/avsessisozx/sayi-atolyesi/releases/latest"><code>v0.1.0</code></a></td></tr>
+<tr><td width="44"><a href="https://github.com/avsessisozx/xnagram"><img src="kartlar/simge/xnagram.svg" width="36"></a></td><td><a href="https://github.com/avsessisozx/xnagram"><b>XNagram</b></a><br><sub>A Telegram client based on Nagram X, with a translate button that is always visible.</sub></td><td align="right" nowrap><a href="https://github.com/avsessisozx/xnagram/releases/latest"><code>v1262</code></a></td></tr>
+<tr><td width="44"><a href="https://github.com/avsessisozx/Droid-WinOs"><img src="kartlar/simge/Droid-WinOs.svg" width="36"></a></td><td><a href="https://github.com/avsessisozx/Droid-WinOs"><b>Droid-WinOs</b></a><br><sub>An experiment to run Windows programs (not games) on a phone.</sub></td><td align="right" nowrap><a href="https://github.com/avsessisozx/Droid-WinOs/releases/latest"><code>v0.1.18-winos</code> <sub>pre-release</sub></a></td></tr>
+<tr><td width="44"><a href="https://github.com/avsessisozx/redmi-sunucu"><img src="kartlar/simge/redmi-sunucu.svg" width="36"></a></td><td><a href="https://github.com/avsessisozx/redmi-sunucu"><b>Redmi Sunucu</b></a><br><sub>Turns a rooted phone with a broken screen into a home server that runs all day: web panel, file server and battery protection.</sub></td><td align="right" nowrap><a href="https://github.com/avsessisozx/redmi-sunucu/releases/latest"><code>v0.9.15</code></a></td></tr>
+<tr><th colspan="3" align="left">💻 Windows</th></tr>
+<tr><td width="44"><a href="https://github.com/avsessisozx/EkranIsikKontrol"><img src="kartlar/simge/EkranIsikKontrol.svg" width="36"></a></td><td><a href="https://github.com/avsessisozx/EkranIsikKontrol"><b>Ekran Işık Kontrol</b></a><br><sub>Change monitor brightness with a slider like on a phone. It also sets resolution, refresh rate, night light and mouse light.</sub></td><td align="right" nowrap><a href="https://github.com/avsessisozx/EkranIsikKontrol/releases/latest"><code>v1.0.0</code></a></td></tr>
+<tr><td width="44"><a href="https://github.com/avsessisozx/telefon-ekrani"><img src="kartlar/simge/telefon-ekrani.svg" width="36"></a></td><td><a href="https://github.com/avsessisozx/telefon-ekrani"><b>Telefon Ekranı</b></a><br><sub>Use an Android phone with a broken screen from your computer: screen, mouse and keyboard through scrcpy.</sub></td><td align="right" nowrap><a href="https://github.com/avsessisozx/telefon-ekrani/releases/latest"><code>v1.2.1</code></a></td></tr>
+<tr><td width="44"><a href="https://github.com/avsessisozx/K55Kontrol"><img src="kartlar/simge/K55Kontrol.svg" width="36"></a></td><td><a href="https://github.com/avsessisozx/K55Kontrol"><b>K55 Kontrol</b></a><br><sub>A light lighting and macro app for the Corsair K55 RGB PRO keyboard. It does not need iCUE.</sub></td><td align="right" nowrap><a href="https://github.com/avsessisozx/K55Kontrol/releases/latest"><code>v2.2.0</code></a></td></tr>
+<tr><td width="44"><a href="https://github.com/avsessisozx/douyin-indirici"><img src="kartlar/simge/douyin-indirici.svg" width="36"></a></td><td><a href="https://github.com/avsessisozx/douyin-indirici"><b>Douyin İndirici</b></a><br><sub>Downloads Douyin videos and pictures one by one or a whole profile at once. There is also an Android version.</sub></td><td align="right" nowrap><a href="https://github.com/avsessisozx/douyin-indirici/releases/latest"><code>v1.2.0</code></a></td></tr>
+<tr><td width="44"><a href="https://github.com/avsessisozx/instagram-indirici"><img src="kartlar/simge/instagram-indirici.svg" width="36"></a></td><td><a href="https://github.com/avsessisozx/instagram-indirici"><b>Instagram İndirici</b></a><br><sub>Downloads public Instagram profiles in bulk. There is also an Android version and a Chrome extension.</sub></td><td align="right" nowrap><a href="https://github.com/avsessisozx/instagram-indirici/releases/latest"><code>v1.11.1</code></a></td></tr>
+<tr><td width="44"><a href="https://github.com/avsessisozx/Mark-Down-42"><img src="kartlar/simge/Mark-Down-42.svg" width="36"></a></td><td><a href="https://github.com/avsessisozx/Mark-Down-42"><b>Reels Gözlemci</b></a><br><sub>Watches the Instagram Reels feed and saves it to a dataset, so you can study how the feed reacts.</sub></td><td align="right" nowrap><a href="https://github.com/avsessisozx/Mark-Down-42/releases/latest"><code>v0.6.0</code></a></td></tr>
+<tr><td width="44"><a href="https://github.com/avsessisozx/kimlik-merkezi"><img src="kartlar/simge/kimlik-merkezi.svg" width="36"></a></td><td><a href="https://github.com/avsessisozx/kimlik-merkezi"><b>Kimlik Merkezi</b></a><br><sub>Collects your digital traces on your own computer and gives search and AI tools read-only access.</sub></td><td align="right" nowrap><a href="https://github.com/avsessisozx/kimlik-merkezi/releases/latest"><code>v0.3.0</code> <sub>pre-release</sub></a></td></tr>
+<tr><th colspan="3" align="left">📱 💻 Android and Windows</th></tr>
+<tr><td width="44"><a href="https://github.com/avsessisozx/tablet-ekran"><img src="kartlar/simge/tablet-ekran.svg" width="36"></a></td><td><a href="https://github.com/avsessisozx/tablet-ekran"><b>TabletEkran</b></a><br><sub>Turns an old Android tablet into a wireless second screen for Windows.</sub></td><td align="right" nowrap><a href="https://github.com/avsessisozx/tablet-ekran/releases/latest"><code>v0.3.0</code></a></td></tr>
+</table>
 
 ---
 
-<sub>Kartlardaki sürüm numaraları her gün kendiliğinden güncellenir. Uygulamaları yalnızca bu hesabın sürüm sayfalarından indir.</sub>
+<sub>Version numbers update automatically every day. Download the apps only from the release pages of this account.</sub>
