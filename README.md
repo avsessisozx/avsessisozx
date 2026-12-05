@@ -1,6 +1,6 @@
 <p align="center"><img src="kartlar/vitrin.png" width="100%" alt="Kendi ihtiyacım için uygulama yapıyorum: OpenPlayer, Telemet, MotoRota, LanBeam, Eski Kamera, K55 Kontrol ve Ekran Işık Kontrol ekran görüntüleri"></p>
 
-Merhaba, ben Mehmet Salih. Kendi işime yarayan uygulamaları kendim yazıyorum: motosiklette kullandıklarım, ekranı kırık eski telefonları yeniden işe yarar hale getirenler, bilgisayarda her gün uğraştığım işleri kolaylaştıranlar. Hepsi ücretsiz, reklamsız ve açık kaynak.
+Kendi ihtiyacım için Android ve Windows uygulamaları yazıyorum. Hepsi ücretsiz, reklamsız ve açık kaynak.
 
 ## ⭐ Öne çıkanlar
 
@@ -57,12 +57,6 @@ Merhaba, ben Mehmet Salih. Kendi işime yarayan uygulamaları kendim yazıyorum:
 <tr><th colspan="3" align="left">📱 💻 İkisi de</th></tr>
 <tr><td width="44"><a href="https://github.com/avsessisozx/tablet-ekran"><img src="kartlar/simge/tablet-ekran.svg" width="36"></a></td><td><a href="https://github.com/avsessisozx/tablet-ekran"><b>TabletEkran</b></a><br><sub>Eski Android tableti Windows için kablosuz ikinci ekrana çevirir</sub></td><td align="right" nowrap><a href="https://github.com/avsessisozx/tablet-ekran/releases/latest"><code>v0.3.0</code></a></td></tr>
 </table>
-
-### 🧩 Diğer
-
-- [APK Çalıştırıcı](https://github.com/avsessisozx/apk-calistirici): APK'ya çift tıkla, Android uygulaması Windows'ta açılsın. Geliştirme aşamasında.
-- [Ekransız Android → PC](https://github.com/avsessisozx/ekransiz-android-scrcpy): Ekranı bozuk telefonu adb ve scrcpy ile bilgisayardan kontrol etme rehberi (İngilizce).
-- Başkalarının projelerinden fork'lar: [apk-reverse](https://github.com/avsessisozx/apk-reverse) (APK tersine mühendislik aracı), [sabantv](https://github.com/avsessisozx/sabantv) (Cloudstream eklenti şablonu).
 
 ---
 

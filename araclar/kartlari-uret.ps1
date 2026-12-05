@@ -150,7 +150,6 @@ foreach ($x in ($tumu | Where-Object { $_.surum.tarih } | Sort-Object { $_.surum
     [void]$son.AppendLine("- **[$($x.p.ad) $($x.surum.etiket)](https://github.com/$kullanici/$($x.p.repo)/releases/tag/$($x.surum.etiket))** · $($t.Day) $($aylar[$t.Month]) $($t.Year)")
 }
 
-$diger = [IO.File]::ReadAllText((Join-Path $PSScriptRoot 'diger.md'), $utf8).Trim()
 $toplam = $tumu.Count
 $readme = @"
 <p align="center"><img src="kartlar/vitrin.png" width="100%" alt="Kendi ihtiyacım için uygulama yapıyorum: OpenPlayer, Telemet, MotoRota, LanBeam, Eski Kamera, K55 Kontrol ve Ekran Işık Kontrol ekran görüntüleri"></p>
@@ -168,8 +167,6 @@ $($son.ToString().Trim())
 ## 🗂️ Tüm projeler ($toplam)
 
 $($liste.ToString().Trim())
-
-$diger
 
 ---
 
