@@ -89,7 +89,7 @@ function Simge-Yolu([object]$p) {
 # ---------------- Üretim ----------------
 $simgeKlasoru = Join-Path $kok 'kartlar/simge'
 if (-not (Test-Path $simgeKlasoru)) { New-Item -ItemType Directory -Path $simgeKlasoru | Out-Null }
-$platformAdi = @{ android = '📱 Android'; windows = '💻 Windows'; ikisi = '📱 💻 İkisi de' }
+$platformAdi = @{ android = '📱 Android'; windows = '💻 Windows'; ikisi = '📱 💻 Android and Windows' }
 
 $tumu = New-Object System.Collections.Generic.List[object]
 foreach ($b in $veri.bolumler) {
@@ -104,9 +104,9 @@ foreach ($b in $veri.bolumler) {
 
 function Surum-Metni($s) {
     if ($s.hata) { return '' }
-    if (-not $s.etiket) { return '<sub>geliştiriliyor</sub>' }
+    if (-not $s.etiket) { return '<sub>in development</sub>' }
     $m = "<code>$(Kacir $s.etiket)</code>"
-    if ($s.on) { $m += ' <sub>ön sürüm</sub>' }
+    if ($s.on) { $m += ' <sub>pre-release</sub>' }
     return $m
 }
 
@@ -118,10 +118,10 @@ foreach ($repo in $veri.one_cikanlar) {
     if (-not $x) { continue }
     $u = "https://github.com/$kullanici/$repo"
     [void]$one.AppendLine("<td width=`"33%`" valign=`"top`" align=`"center`">")
-    [void]$one.AppendLine("<a href=`"$u`"><img src=`"kartlar/ekran/$repo.png`" width=`"200`" alt=`"$(Kacir $x.p.ad) ekran görüntüsü`"></a><br><br>")
+    [void]$one.AppendLine("<a href=`"$u`"><img src=`"kartlar/ekran/$repo.png`" width=`"200`" alt=`"Screenshot of $(Kacir $x.p.ad)`"></a><br><br>")
     [void]$one.AppendLine("<a href=`"$u`"><img src=`"$(Simge-Yolu $x.p)`" width=`"28`" align=`"absmiddle`"> <b>$(Kacir $x.p.ad)</b></a><br>")
     [void]$one.AppendLine("<sub>$(Kacir $x.p.aciklama)</sub><br><br>")
-    $indir = if ($x.surum.etiket) { "<a href=`"$u/releases/latest`">⬇️ İndir</a> · $(Surum-Metni $x.surum)" } else { Surum-Metni $x.surum }
+    $indir = if ($x.surum.etiket) { "<a href=`"$u/releases/latest`">⬇️ Download</a> · $(Surum-Metni $x.surum)" } else { Surum-Metni $x.surum }
     [void]$one.AppendLine("$indir")
     [void]$one.AppendLine('</td>')
 }
@@ -143,34 +143,36 @@ foreach ($x in $tumu) {
 [void]$liste.AppendLine('</table>')
 
 # Son sürümler (en yeni 5)
-$aylar = @('', 'Ocak', 'Şubat', 'Mart', 'Nisan', 'Mayıs', 'Haziran', 'Temmuz', 'Ağustos', 'Eylül', 'Ekim', 'Kasım', 'Aralık')
+$aylar = @('', 'January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December')
 $son = New-Object System.Text.StringBuilder
 foreach ($x in ($tumu | Where-Object { $_.surum.tarih } | Sort-Object { $_.surum.tarih } -Descending | Select-Object -First 5)) {
     $t = $x.surum.tarih.ToUniversalTime().AddHours(3)
-    [void]$son.AppendLine("- **[$($x.p.ad) $($x.surum.etiket)](https://github.com/$kullanici/$($x.p.repo)/releases/tag/$($x.surum.etiket))** · $($t.Day) $($aylar[$t.Month]) $($t.Year)")
+    [void]$son.AppendLine("- **[$($x.p.ad) $($x.surum.etiket)](https://github.com/$kullanici/$($x.p.repo)/releases/tag/$($x.surum.etiket))** · $($aylar[$t.Month]) $($t.Day), $($t.Year)")
 }
 
 $toplam = $tumu.Count
 $readme = @"
-<p align="center"><img src="kartlar/vitrin.png" width="100%" alt="Kendi ihtiyacım için uygulama yapıyorum: OpenPlayer, Telemet, MotoRota, LanBeam, Eski Kamera, K55 Kontrol ve Ekran Işık Kontrol ekran görüntüleri"></p>
+<p align="center"><img src="kartlar/vitrin.png" width="100%" alt="Screenshots of OpenPlayer, Telemet, MotoRota, LanBeam, Eski Kamera, K55 Kontrol and Ekran Işık Kontrol"></p>
 
-$($veri.giris)
+<h1 align="center">Apps I build for my own needs</h1>
 
-## ⭐ Öne çıkanlar
+<p align="center">$($veri.giris)</p>
+
+## ⭐ Featured
 
 $($one.ToString().Trim())
 
-## 🆕 Son sürümler
+## 🆕 Latest releases
 
 $($son.ToString().Trim())
 
-## 🗂️ Tüm projeler ($toplam)
+## 🗂️ All projects ($toplam)
 
 $($liste.ToString().Trim())
 
 ---
 
-<sub>Sürüm numaraları her gün kendiliğinden güncellenir. Uygulamaları yalnızca bu hesabın sürüm sayfalarından indir.</sub>
+<sub>Version numbers update automatically every day. Download the apps only from the release pages of this account.</sub>
 "@
 Yaz-Dosya (Join-Path $kok 'README.md') ($readme.Replace("`r`n", "`n") + "`n")
 Write-Host "Tamam: $toplam proje, README.md yazıldı."
