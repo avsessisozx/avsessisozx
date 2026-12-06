@@ -5,6 +5,56 @@
     "Telemet",
     "motorota"
   ],
+  "arayanlar": [
+    {
+      "soru": "Turn an Android phone with a broken screen into a home server?",
+      "ad": "Redmi Sunucu",
+      "repo": "redmi-sunucu",
+      "cevap": "a Magisk module that runs 24/7: web panel, file server, torrent and video downloads, Telegram download bot, Tailscale remote access and battery protection."
+    },
+    {
+      "soru": "Use an Android phone with a broken screen from your PC?",
+      "ad": "Telefon Ekranı",
+      "repo": "telefon-ekrani",
+      "cevap": "a Windows app around scrcpy and adb: see the screen, use mouse and keyboard, over USB or Wi-Fi."
+    },
+    {
+      "soru": "Screen is dead and USB debugging is off?",
+      "ad": "Screenless Android",
+      "repo": "ekransiz-android-scrcpy",
+      "cevap": "a guide to enable adb from recovery (OrangeFox, adb_keys, init script) so scrcpy can connect."
+    },
+    {
+      "soru": "GPS data on DJI Osmo Action videos without the GPS remote?",
+      "ad": "Telemet",
+      "repo": "Telemet",
+      "cevap": "your Android phone acts as the GPS remote: speed, route, altitude and lean angle."
+    },
+    {
+      "soru": "Corsair K55 RGB PRO lighting and macros without iCUE?",
+      "ad": "K55 Kontrol",
+      "repo": "K55Kontrol",
+      "cevap": "a small Windows app that talks to the keyboard directly."
+    },
+    {
+      "soru": "An mpv-based video player for Android with full ASS subtitles?",
+      "ad": "OpenPlayer",
+      "repo": "Openplayer",
+      "cevap": "free and ad-free, with subtitle translation, 360° video and SMB/FTP/WebDAV playback."
+    },
+    {
+      "soru": "A brightness slider for desktop monitors on Windows?",
+      "ad": "Ekran Işık Kontrol",
+      "repo": "EkranIsikKontrol",
+      "cevap": "sets monitor brightness over DDC/CI, plus resolution, refresh rate and night light."
+    },
+    {
+      "soru": "An old Android tablet as a second screen for Windows?",
+      "ad": "TabletEkran",
+      "repo": "tablet-ekran",
+      "cevap": "a wireless second monitor."
+    }
+  ],
   "bolumler": [
     {
       "baslik": "Android",

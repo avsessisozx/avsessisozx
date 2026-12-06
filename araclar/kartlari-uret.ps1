@@ -150,6 +150,14 @@ foreach ($x in ($tumu | Where-Object { $_.surum.tarih } | Sort-Object { $_.surum
     [void]$son.AppendLine("- **[$($x.p.ad) $($x.surum.etiket)](https://github.com/$kullanici/$($x.p.repo)/releases/tag/$($x.surum.etiket))** · $($aylar[$t.Month]) $($t.Day), $($t.Year)")
 }
 
+# "Looking for..." bölümü: sorun -> proje (arama motorları ve ziyaretçiler için)
+$ara = New-Object System.Text.StringBuilder
+foreach ($a in $veri.arayanlar) {
+    $u = if ($a.repo) { "https://github.com/$kullanici/$($a.repo)" } else { $a.url }
+    [void]$ara.AppendLine("- **$(Kacir $a.soru)** → [$(Kacir $a.ad)]($u): $(Kacir $a.cevap)")
+}
+$araBolum = if ($ara.Length -gt 0) { "## 🔎 Looking for one of these?`n`n$($ara.ToString().Trim())`n`n" } else { '' }
+
 $toplam = $tumu.Count
 $readme = @"
 <p align="center"><img src="kartlar/vitrin.png" width="100%" alt="Screenshots of OpenPlayer, Telemet, MotoRota, LanBeam, Eski Kamera, K55 Kontrol and Ekran Işık Kontrol"></p>
@@ -162,7 +170,7 @@ $readme = @"
 
 $($one.ToString().Trim())
 
-## 🆕 Latest releases
+$($araBolum)## 🆕 Latest releases
 
 $($son.ToString().Trim())
 
