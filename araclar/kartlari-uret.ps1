@@ -5,7 +5,7 @@
 
 $ErrorActionPreference = 'Stop'
 $kok = Split-Path -Parent $PSScriptRoot
-$kullanici = 'avsessisozx'
+$kullanici = 'bengutamga'
 $utf8 = New-Object System.Text.UTF8Encoding $false
 
 function Yaz-Dosya([string]$yol, [string]$metin) { [IO.File]::WriteAllText($yol, $metin, $utf8) }
